@@ -1,0 +1,6 @@
+@_4EC_Seguridad_HostAddress = http://localhost:5150
+
+GET {{_4EC_Seguridad_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
